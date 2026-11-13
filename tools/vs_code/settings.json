@@ -57,7 +57,7 @@
         "**/.DS_Store": true,
         "**/bin": true,
         "**/obj": true,
-        "**/.vscode": true,
+        "**/.vscode": false,
         "**/.vs": true,
         // 屏蔽 Node.js Npm 包引用目录
         "node_modules": true,
@@ -316,4 +316,17 @@
             "path": "C:\\Program Files\\dotnet\\dotnet.exe"
         }
     ],
+    "explorer.confirmPasteNative": false,
+    "terminal.integrated.fontFamily": "Consolas",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell",
+            "args": ["-NoExit", "/c", "chcp 65001"],
+        },
+    },
+    "dotnet.server.useOmnisharp": false,
+    "csharp.suppressDotnetRestoreNotification": true,
+    "csharp.debug.console": "integratedTerminal",
 }
