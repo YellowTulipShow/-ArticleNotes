@@ -23,6 +23,7 @@
         echo \"Sync completed. Changes are in working directory of $current_branch\"; \
         echo \"Run 'git add .' and 'git commit' to save changes\"; \
     }; f"
+    gits = !D:/Tools/GitCheckCommand-v2.1.1-win-x64/GitCheckCommand.exe --console WindowGitBash
 [credential]
     helper = store
 [core]
