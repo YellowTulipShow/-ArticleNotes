@@ -3,6 +3,9 @@
 ## 应用程序目录获取
 
 ```C#
+// 推荐使用地址
+AppContext.BaseDirectory
+
 // 获取程序的基目录。 应用程序所在目录地址 (注意: 不是执行程序所在的地址)
 System.AppDomain.CurrentDomain.BaseDirectory
 
